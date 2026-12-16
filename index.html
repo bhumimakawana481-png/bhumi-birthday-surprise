@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffe8f0">
+  <title>For Bhumi — Sweetest Birthday Gift</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true">✿　♡　✧　✿　♡　✧　✿</div>
+  <main class="shell">
+    <section class="screen active" id="welcome">
+      <div class="bunny">🐰</div><p class="eyebrow">A LITTLE SURPRISE FOR</p>
+      <h1>BHUMI<span>♡</span></h1>
+      <p class="sub">A tiny pastel world made just for you.</p>
+      <button class="primary" id="startBtn">Open your surprise ✨</button>
+      <p class="tiny">Made with lots of care · best viewed on mobile</p>
+    </section>
+
+    <section class="screen" id="lock">
+      <div class="bunny">🎀🐰</div><p class="eyebrow">MOCHI'S SECRET DOOR</p>
+      <h2>One little secret…</h2><p class="sub">Enter the 4-digit birthday code.</p>
+      <div class="dots" id="dots">○ ○ ○ ○</div>
+      <div class="keypad" id="keypad">
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button data-key="clear">⌫</button><button data-key="0">0</button><button data-key="enter">♡</button>
+      </div><p class="tiny" id="pinHint">Hint: the starter code is 1432. You can change it in script.js.</p>
+      <button class="textbtn" data-go="welcome">Back</button>
+    </section>
+
+    <section class="screen" id="home">
+      <div class="bunny">🌷🐰🌷</div><p class="eyebrow">SPECIAL DELIVERY.EXE</p>
+      <h2>Happy Birthday,<br><em>Bhumi!</em></h2>
+      <p class="sub">Today, this little corner of the internet is all yours.</p>
+      <div class="window">
+        <div class="bar"><span>♡ a note for you</span><span>— □ ×</span></div>
+        <p>Some people make ordinary days feel a little brighter. This surprise is a small reminder that you are appreciated. 💗</p>
+      </div>
+      <button class="primary" data-go="gifts">Show me the gifts 🎁</button>
+      <button class="textbtn" data-go="photos">See our photo corner</button>
+    </section>
+
+    <section class="screen" id="photos">
+      <p class="eyebrow">MEMORIES.ZIP</p><h2>Photo corner 📸</h2>
+      <p class="sub">A couple of lovely snapshots, saved in one little place.</p>
+      <div class="gallery">
+        <figure><img src="assets/bhumi-photo-1.png" alt="Bhumi in a red saree"><figcaption>Little moments, lovely memories ♡</figcaption></figure>
+        <figure><img src="assets/bhumi-photo-2.jpg" alt="Bhumi smiling"><figcaption>A picture worth keeping 🌸</figcaption></figure>
+      </div>
+      <button class="primary" data-go="gifts">Back to the gifts 🎁</button>
+      <button class="textbtn" data-go="home">Home</button>
+    </section>
+
+    <section class="screen" id="gifts">
+      <p class="eyebrow">MYSTERY_GIFTS.APP</p><h2>Three little surprises</h2>
+      <p class="sub">Tap each gift to open it.</p>
+      <div class="giftgrid">
+        <button class="gift" data-gift="cake"><span>🎂</span><b>Wish time</b><small>Open gift 1</small></button>
+        <button class="gift" data-gift="letter"><span>💌</span><b>A little letter</b><small>Open gift 2</small></button>
+        <button class="gift" data-gift="stars"><span>🎁</span><b>One more thing</b><small>Open gift 3</small></button>
+      </div>
+      <p class="tiny" id="progress">0 / 3 gifts opened</p>
+      <button class="textbtn" data-go="photos">Photo corner</button>
+    </section>
+
+    <section class="screen" id="cake">
+      <p class="eyebrow">CAKE_STUDIO.APP</p><h2>A wish just for you 🎂</h2>
+      <div class="cake">🧁</div><p class="sub">Make a wish, Bhumi, and tap the candles.</p>
+      <div class="candles" id="candles"><button>🕯️</button><button>🕯️</button><button>🕯️</button><button>🕯️</button><button>🕯️</button></div>
+      <button class="primary" id="blow">✨ Make a wish!</button>
+      <p class="tiny" id="cakeMsg"></p><button class="textbtn" data-go="gifts">Back to gifts</button>
+    </section>
+
+    <section class="screen" id="letter">
+      <p class="eyebrow">LOVE_LETTER.TXT</p><h2>A little note 💗</h2>
+      <div class="letter">
+        <p>Dear Bhumi,</p>
+        <p>May your birthday be filled with gentle smiles, sweet surprises, and moments that make you feel truly special.</p>
+        <p>Keep being your wonderful self. I hope the year ahead brings you happiness, confidence, new adventures, and countless reasons to smile.</p>
+        <p class="sign">With warm wishes,<br>Someone who wanted to make you smile ♡</p>
+      </div>
+      <button class="textbtn" data-go="gifts">Back to gifts</button>
+    </section>
+
+    <section class="screen" id="stars">
+      <p class="eyebrow">SURPRISE.PKG</p><h2>One more wish ✨</h2>
+      <div class="starbox">🌙 ⭐ 🌷 ⭐ 🌙</div>
+      <p class="sub">May every new day bring a little more magic, peace, and happiness your way.</p>
+      <button class="primary" data-go="gifts">Back to gifts</button>
+    </section>
+  </main>
+  <footer>made with ♡ for Bhumi</footer>
+  <script src="script.js"></script>
+</body></html>
